@@ -1,0 +1,16 @@
+C:\Users\akash\source\repos\neetcode\neetcode\bin\Debug\net11.0\neetcode.exe
+C:\Users\akash\source\repos\neetcode\neetcode\bin\Debug\net11.0\neetcode.deps.json
+C:\Users\akash\source\repos\neetcode\neetcode\bin\Debug\net11.0\neetcode.runtimeconfig.json
+C:\Users\akash\source\repos\neetcode\neetcode\bin\Debug\net11.0\neetcode.runtimeconfig.dev.json
+C:\Users\akash\source\repos\neetcode\neetcode\bin\Debug\net11.0\neetcode.dll
+C:\Users\akash\source\repos\neetcode\neetcode\bin\Debug\net11.0\neetcode.pdb
+C:\Users\akash\source\repos\neetcode\neetcode\obj\Debug\net11.0\neetcode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\akash\source\repos\neetcode\neetcode\obj\Debug\net11.0\neetcode.AssemblyInfoInputs.cache
+C:\Users\akash\source\repos\neetcode\neetcode\obj\Debug\net11.0\neetcode.AssemblyInfo.cs
+C:\Users\akash\source\repos\neetcode\neetcode\obj\Debug\net11.0\neetcode.csproj.CoreCompileInputs.cache
+C:\Users\akash\source\repos\neetcode\neetcode\obj\Debug\net11.0\neetcode.dll
+C:\Users\akash\source\repos\neetcode\neetcode\obj\Debug\net11.0\refint\neetcode.dll
+C:\Users\akash\source\repos\neetcode\neetcode\obj\Debug\net11.0\neetcode.pdb
+C:\Users\akash\source\repos\neetcode\neetcode\obj\Debug\net11.0\neetcode.genruntimeconfig.cache
+C:\Users\akash\source\repos\neetcode\neetcode\obj\Debug\net11.0\ref\neetcode.dll
+C:\Users\akash\source\repos\neetcode\neetcode\obj\Debug\net11.0\neetcode.csproj.Up2Date
